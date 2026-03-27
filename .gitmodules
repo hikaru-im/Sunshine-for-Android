@@ -1,0 +1,4 @@
+[submodule "app/src/main/cpp/sunshine"]
+	path = app/src/main/cpp/sunshine
+	url = https://github.com/hikaru-im/Sunshine
+	branch = master
