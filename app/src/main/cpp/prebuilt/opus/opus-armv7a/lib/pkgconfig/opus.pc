@@ -1,0 +1,16 @@
+# Opus codec reference implementation pkg-config file
+
+prefix=/Users/runner/work/MRFFToolChainBuildShell/MRFFToolChainBuildShell/build/product/android/universal/opus/opus-armv7a
+exec_prefix=/Users/runner/work/MRFFToolChainBuildShell/MRFFToolChainBuildShell/build/product/android/universal/opus/opus-armv7a/bin
+libdir=/Users/runner/work/MRFFToolChainBuildShell/MRFFToolChainBuildShell/build/product/android/universal/opus/opus-armv7a/lib
+includedir=/Users/runner/work/MRFFToolChainBuildShell/MRFFToolChainBuildShell/build/product/android/universal/opus/opus-armv7a/include
+
+Name: Opus
+Description: Opus IETF audio codec ( build)
+URL: https://opus-codec.org/
+Version: 1.5.2
+Requires:
+Conflicts:
+Libs: -L/Users/runner/work/MRFFToolChainBuildShell/MRFFToolChainBuildShell/build/product/android/universal/opus/opus-armv7a/lib -lopus
+Libs.private: -lm
+Cflags: -I/Users/runner/work/MRFFToolChainBuildShell/MRFFToolChainBuildShell/build/product/android/universal/opus/opus-armv7a/include/opus

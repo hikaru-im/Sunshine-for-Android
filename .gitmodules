@@ -2,3 +2,9 @@
 	path = app/src/main/cpp/sunshine
 	url = https://github.com/hikaru-im/Sunshine
 	branch = master
+[submodule "app/src/main/cpp/third-party/nlohmann_json"]
+	path = app/src/main/cpp/third-party/nlohmann_json
+	url = https://github.com/nlohmann/json.git
+[submodule "app/src/main/cpp/third-party/boost"]
+	path = app/src/main/cpp/third-party/boost
+	url = https://github.com/boostorg/boost.git

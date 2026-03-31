@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Hikaru/Downloads/ffmpeg7-android-universal-7.1.1/openssl/openssl-arm64/lib/**)",
+      "Read(//c/Users/Hikaru/Downloads/ffmpeg7-android-universal-7.1.1/opus/opus-arm64/include/opus/**)",
+      "Read(//c/Users/Hikaru/Downloads/ffmpeg7-android-universal-7.1.1/opus/opus-arm64/lib/**)"
+    ]
+  }
+}

@@ -5,6 +5,9 @@ plugins {
 
 android {
     namespace = "im.hikaru.sunshine"
+
+    ndkVersion = "30.0.14904198"
+
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -19,6 +22,12 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        externalNativeBuild {
+            cmake {
+                abiFilters += listOf("arm64-v8a")
+                cppFlags += ""
+            }
+        }
     }
 
     buildTypes {
@@ -37,11 +46,18 @@ android {
     buildFeatures {
         compose = true
     }
+    externalNativeBuild {
+        cmake {
+            path = file("src/main/cpp/CMakeLists.txt")
+            version = "4.1.2"
+        }
+    }
 }
 
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
